@@ -3,12 +3,15 @@
 [ Informe Técnico y Laboratorios de Investigación: Active Directory ] 
 
 📌 RESUMEN EJECUTIVO: 
+
 Este documento y su repositorio asociado funcionan como un informe técnico de investigación y práctica. Documenta cómo funciona la columna vertebral de las redes corporativas (Active Directory), por qué es el objetivo número uno de los ciberataques y cómo auditar y proteger su infraestructura.
 
 🎯 1. Objetivo del Proyecto
+
 Analizar, desplegar y auditar entornos de Active Directory (AD) mediante laboratorios prácticos controlados. El propósito central es trascender la teoría para comprender cómo se gobiernan las identidades empresariales, detectar malas configuraciones críticas y documentar soluciones reales de endurecimiento (Hardening).
 
 🧠 2. ¿Por qué realizamos estos laboratorios?
+
 Más del 90% de las empresas a nivel mundial dependen de Active Directory para gestionar usuarios, equipos y permisos. Practicar en entornos simulados nos permite responder a tres necesidades reales de la industria:
 [ Teoría de Redes ]   ──▶   [ Simulación de Dominio ]   ──▶   [ Detección de Fallos ]   ──▶   [ Seguridad Defensiva ]
 
