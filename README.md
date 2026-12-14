@@ -6,9 +6,11 @@
 
 Este documento y su repositorio asociado funcionan como un informe técnico de investigación y práctica. Documenta cómo funciona la columna vertebral de las redes corporativas (Active Directory), por qué es el objetivo número uno de los ciberataques y cómo auditar y proteger su infraestructura.
 
+
 🎯 1. Objetivo del Proyecto
 
 Analizar, desplegar y auditar entornos de Active Directory (AD) mediante laboratorios prácticos controlados. El propósito central es trascender la teoría para comprender cómo se gobiernan las identidades empresariales, detectar malas configuraciones críticas y documentar soluciones reales de endurecimiento (Hardening).
+
 
 🧠 2. ¿Por qué realizamos estos laboratorios?
 
@@ -21,6 +23,7 @@ Más del 90% de las empresas a nivel mundial dependen de Active Directory para g
 
 •	🕵️ Ojo crítico de auditoría: Identificar brechas silenciosas que suelen quedar abiertas por errores humanos en entornos de producción.
 
+
 🚀 3. ¿En qué nos ayuda esta práctica profesionalmente?
 
 Dominar el funcionamiento interno de Active Directory cierra la brecha entre la administración de sistemas y la ciberseguridad moderna:
@@ -31,6 +34,7 @@ Dominar el funcionamiento interno de Active Directory cierra la brecha entre la 
 🔍 Diagnóstico y SOC	Interpretar registros de eventos (logs), detectar comportamientos anómalos y aplicar el principio de Mínimo Privilegio.
 
 🛡️ Gestión de Riesgos	Traducir vulnerabilidades técnicas de configuración en planes de mitigación claros y accionables.
+
 
 
 ⚠️ 4. Impacto en la Ciberseguridad: 
@@ -47,7 +51,10 @@ En los informes de este repositorio se estudian y mitigan los cuatro vectores de
 •	🔑 Fallos de Autenticación: Exposición a ataques como Kerberoasting o Pass-the-Hash por contraseñas débiles o cuentas de servicio sin proteger.
 
 
+
 📂 Cómo leer los informes
 Todos los reportes detallados, capturas de evidencia y análisis paso a paso se encuentran disponibles en formato PDF en la lista superior de archivos del repositorio (haz clic sobre cualquier documento para visualizarlo directamente en pantalla).
+
+
 
 Autor: Andrés Pila   •   Repositorio: github.com/andrespila96-blip
