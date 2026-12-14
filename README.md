@@ -1,2 +1,1 @@
-# Laboratorios-de-Active-Directory
-Reportes técnicos, apuntes y laboratorios prácticos sobre Active Directory
+[Informe_Active_Directory.pdf](https://github.com/user-attachments/files/36304485/Informe_Active_Directory.pdf)
