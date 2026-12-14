@@ -1,5 +1,7 @@
 PORTAFOLIO TÉCNICO  |  CIBERSEGURIDAD & REDES  |  ACTIVE DIRECTORY
+
 Informe Técnico y Laboratorios de Investigación: Active Directory
+
 Autor: Andrés Pila   •   Repositorio: github.com/andrespila96-blip
 
 📌 RESUMEN EJECUTIVO: Este documento y su repositorio asociado funcionan como un informe técnico de investigación y práctica. Documenta cómo funciona la columna vertebral de las redes corporativas (Active Directory), por qué es el objetivo número uno de los ciberataques y cómo auditar y proteger su infraestructura.
