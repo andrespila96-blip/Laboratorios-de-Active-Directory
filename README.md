@@ -1,8 +1,6 @@
-PORTAFOLIO TÉCNICO  |  CIBERSEGURIDAD & REDES  |  ACTIVE DIRECTORY
+                          PORTAFOLIO TÉCNICO  |  CIBERSEGURIDAD & REDES  |  ACTIVE DIRECTORY
 
-Informe Técnico y Laboratorios de Investigación: Active Directory
-
-Autor: Andrés Pila   •   Repositorio: github.com/andrespila96-blip
+[ Informe Técnico y Laboratorios de Investigación: Active Directory ] 
 
 📌 RESUMEN EJECUTIVO: Este documento y su repositorio asociado funcionan como un informe técnico de investigación y práctica. Documenta cómo funciona la columna vertebral de las redes corporativas (Active Directory), por qué es el objetivo número uno de los ciberataques y cómo auditar y proteger su infraestructura.
 
@@ -37,3 +35,4 @@ En los informes de este repositorio se estudian y mitigan los cuatro vectores de
 📂 Cómo leer los informes
 Todos los reportes detallados, capturas de evidencia y análisis paso a paso se encuentran disponibles en formato PDF en la lista superior de archivos del repositorio (haz clic sobre cualquier documento para visualizarlo directamente en pantalla).
 
+Autor: Andrés Pila   •   Repositorio: github.com/andrespila96-blip
