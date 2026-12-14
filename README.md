@@ -25,18 +25,27 @@ Más del 90% de las empresas a nivel mundial dependen de Active Directory para g
 
 Dominar el funcionamiento interno de Active Directory cierra la brecha entre la administración de sistemas y la ciberseguridad moderna:
 Área de Impacto	Valor Aportado al Perfil Técnico
+
 🏢 Visión Corporativa	Entender qué activos son críticos en una empresa y cómo se controla el acceso a la información sensible.
+
 🔍 Diagnóstico y SOC	Interpretar registros de eventos (logs), detectar comportamientos anómalos y aplicar el principio de Mínimo Privilegio.
+
 🛡️ Gestión de Riesgos	Traducir vulnerabilidades técnicas de configuración en planes de mitigación claros y accionables.
+
 
 ⚠️ 4. Impacto en la Ciberseguridad: 
 
 El Objetivo Crítico🚨 ALERTA DE RIESGO: En ciberseguridad, comprometer Active Directory equivale a tomar el control total de toda la organización. Por su diseño orientado a la interoperabilidad, cualquier fallo en su configuración se convierte en la puerta de entrada favorita para el Ransomware.
 En los informes de este repositorio se estudian y mitigan los cuatro vectores de ataque más peligrosos contra AD:
+
 •	👑 Escalada de Privilegios: Abuso de permisos mal delegados que permiten a un usuario estándar convertirse en Domain Admin.
+
 •	🕸️ Movimiento Lateral: Uso de credenciales robadas o protocolos antiguos (NTLM) para saltar silenciosamente entre servidores.
+
 •	📜 Abuso de Políticas (GPO): Modificación no autorizada de reglas del dominio para desplegar código malicioso de forma masiva.
+
 •	🔑 Fallos de Autenticación: Exposición a ataques como Kerberoasting o Pass-the-Hash por contraseñas débiles o cuentas de servicio sin proteger.
+
 
 📂 Cómo leer los informes
 Todos los reportes detallados, capturas de evidencia y análisis paso a paso se encuentran disponibles en formato PDF en la lista superior de archivos del repositorio (haz clic sobre cualquier documento para visualizarlo directamente en pantalla).
